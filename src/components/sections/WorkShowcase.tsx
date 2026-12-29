@@ -5,6 +5,7 @@ import { Reveal } from '@/components/ui/Reveal'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { ProjectTile } from '@/components/sections/ProjectTile'
 import { projects } from '@/data/portfolio'
+import { cn } from '@/lib/utils'
 
 export function WorkShowcase() {
   return (
@@ -22,7 +23,14 @@ export function WorkShowcase() {
           ))}
 
           {/* closing tile so the grid always ends on a full row */}
-          <Reveal className="h-full" delay={0.1}>
+          <Reveal
+            className={cn(
+              'h-full',
+              projects.length % 2 === 0 && 'sm:col-span-2',
+              projects.length % 3 === 0 ? 'lg:col-span-3' : 'lg:col-span-1'
+            )}
+            delay={0.1}
+          >
             <div className="flex h-full min-h-[320px] flex-col items-center justify-center rounded-2xl border-2 border-dashed border-ink-200 bg-ink-50 px-6 py-10 text-center">
               <span className="flex h-12 w-12 items-center justify-center rounded-full bg-gold-100 text-gold-700">
                 <Sparkles className="h-6 w-6" />

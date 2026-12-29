@@ -1,5 +1,6 @@
 import { Hero } from '@/components/sections/Hero'
 import { Marquee } from '@/components/sections/Marquee'
+import { ParentCompany } from '@/components/sections/ParentCompany'
 import { ServicesGrid } from '@/components/sections/ServicesGrid'
 import { ThreeDShowcase } from '@/components/sections/ThreeDShowcase'
 import { WhyChooseUs } from '@/components/sections/WhyChooseUs'
@@ -20,6 +21,7 @@ export default function Home() {
     <>
       <Hero />
       <Marquee />
+      <ParentCompany />
       <ServicesGrid />
       <ThreeDShowcase />
       <WhyChooseUs />

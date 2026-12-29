@@ -12,6 +12,13 @@ export const site = {
   founded: 2024,
   projectsCompleted: '6+',
   location: 'India · Working worldwide',
+  parent: {
+    name: 'VVS Enterprises',
+    url: 'https://vvsent.in/',
+    logo: '/vvs-logo.png',
+    description:
+      'Backed by a Tamil Nadu infrastructure and logistics company with 30+ years of experience.',
+  },
 }
 
 export const navLinks = [

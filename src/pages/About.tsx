@@ -1,6 +1,7 @@
 import { PageHeader } from '@/components/sections/PageHeader'
 import { DesignBoard } from '@/components/sections/headerVisuals'
 import { AboutContent } from '@/components/sections/AboutContent'
+import { ParentCompany } from '@/components/sections/ParentCompany'
 import { TechStack } from '@/components/sections/TechStack'
 import { CTASection } from '@/components/sections/CTASection'
 import { usePageMeta } from '@/hooks/usePageMeta'
@@ -21,6 +22,7 @@ export default function About() {
         description="A small, focused agency that builds with care, communicates clearly and stays with you after launch."
         visual={<DesignBoard />}
       />
+      <ParentCompany />
       <AboutContent />
       <TechStack />
       <CTASection />

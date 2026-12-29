@@ -6,7 +6,7 @@ import { Logo } from '@/components/icons/Logo'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Container'
 import { Magnetic } from '@/components/ui/Magnetic'
-import { navLinks } from '@/data/site'
+import { navLinks, site } from '@/data/site'
 import { cn } from '@/lib/utils'
 
 /**
@@ -39,9 +39,28 @@ export function Navbar() {
       )}
     >
       <Container className="flex h-[72px] items-center justify-between">
-        <NavLink to="/" aria-label="YOLO Solutions home">
-          <Logo tone={light ? 'color' : 'light'} />
-        </NavLink>
+        <div className="relative">
+          <NavLink to="/" aria-label="YOLO Solutions home">
+            <Logo tone={light ? 'color' : 'light'} />
+          </NavLink>
+          {/* Positioned outside the flow so the logo and menu keep their places */}
+          <a
+            href={site.parent.url}
+            target="_blank"
+            rel="noopener"
+            className={cn(
+              'absolute left-full top-1/2 ml-3 -translate-y-1/2 whitespace-nowrap border-l py-1 pl-3 text-[11px] leading-snug transition-colors lg:hidden min-[1100px]:block',
+              light
+                ? 'border-ink-200 text-ink-500 hover:text-brand-600'
+                : 'border-white/25 text-white/70 hover:text-white'
+            )}
+          >
+            Digital division of
+            <span className={cn('block font-semibold', light ? 'text-ink-800' : 'text-white')}>
+              {site.parent.name}
+            </span>
+          </a>
+        </div>
 
         <nav
           className={cn(

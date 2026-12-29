@@ -16,42 +16,19 @@ export interface Project {
   surface: string
 }
 
+/** Newest first: add new projects at the top. Home and Our Work both follow this order. */
 export const projects: Project[] = [
   {
-    name: 'Navigate Aviation Academy',
-    category: 'Business Website',
+    name: 'Luna Park & Resort',
+    category: 'Resort Booking Website',
     description:
-      'A multi-section website for an aviation training institute in Trichy, presenting courses, trainers and student success stories, with a built-in enrollment form that turns visitors into applicants.',
-    highlights: ['Course and trainer showcase', 'Student success stories', 'Built-in enrollment form'],
-    tags: ['Education', 'Lead generation', 'Responsive'],
-    url: 'https://navigateaviationacademy.com/',
-    image: '/projects/navigate-aviation-academy.jpg',
-    preview: 'artwork',
-    surface: 'bg-white',
-  },
-  {
-    name: 'Voyage Enterprises',
-    category: 'Landing Page',
-    description:
-      'A conversion-focused landing page for a business finance company, built around a clear funding pitch, trust indicators and one-tap WhatsApp or call-to-apply for fast loan enquiries.',
-    highlights: ['Clear funding pitch', 'Trust stats section', 'One-tap WhatsApp / call to apply'],
-    tags: ['Finance', 'Conversion-focused', 'Mobile-first'],
-    url: 'https://voyagenterprises.com/',
-    image: '/projects/voyage-enterprises.png',
-    preview: 'artwork',
-    surface: 'bg-brand-50',
-  },
-  {
-    name: 'Venkateshwara Associates',
-    category: 'Business Website',
-    description:
-      'A clear, compliance-minded website for a Chennai business-funding firm, explaining its loan options, funding range and five-step process, with responsible-lending promises and eligibility checks by form or WhatsApp.',
-    highlights: ['Loan options and funding range at a glance', 'Five-step process and FAQ', 'Eligibility check and WhatsApp calls to action'],
-    tags: ['Finance', 'Trust-focused', 'Lead generation'],
-    url: 'https://venkateshwaraassociates.com/',
-    image: '/projects/venkateshwara-associates.jpg',
+      'A calm, moonlit booking website for an 11-room resort near Auroville, Pondicherry, with live room availability, a stay-cost calculator and three languages, plus a private front-desk console for managing bookings, rooms and rates.',
+    highlights: ['Live availability across all 11 rooms', 'Stay and bike-rental cost calculator', 'Front-desk console for bookings and room rates'],
+    tags: ['Hospitality', 'Online booking', 'Multilingual'],
+    url: 'https://thelunapark.in/',
+    image: '/projects/luna-park-resort.jpg',
     preview: 'screenshot',
-    surface: 'bg-gradient-to-br from-emerald-50 to-brand-50',
+    surface: 'bg-gradient-to-br from-brand-100 to-gold-100',
   },
   {
     name: 'Mechelle Engineering',
@@ -76,5 +53,41 @@ export const projects: Project[] = [
     image: '/projects/sasi-wonder-cakes.jpg',
     preview: 'screenshot',
     surface: 'bg-gradient-to-br from-gold-100 to-gold-50',
+  },
+  {
+    name: 'Venkateshwara Associates',
+    category: 'Business Website',
+    description:
+      'A clear, compliance-minded website for a Chennai business-funding firm, explaining its loan options, funding range and five-step process, with responsible-lending promises and eligibility checks by form or WhatsApp.',
+    highlights: ['Loan options and funding range at a glance', 'Five-step process and FAQ', 'Eligibility check and WhatsApp calls to action'],
+    tags: ['Finance', 'Trust-focused', 'Lead generation'],
+    url: 'https://venkateshwaraassociates.com/',
+    image: '/projects/venkateshwara-associates.jpg',
+    preview: 'screenshot',
+    surface: 'bg-gradient-to-br from-emerald-50 to-brand-50',
+  },
+  {
+    name: 'Navigate Aviation Academy',
+    category: 'Business Website',
+    description:
+      'A multi-section website for an aviation training institute in Trichy, presenting courses, trainers and student success stories, with a built-in enrollment form that turns visitors into applicants.',
+    highlights: ['Course and trainer showcase', 'Student success stories', 'Built-in enrollment form'],
+    tags: ['Education', 'Lead generation', 'Responsive'],
+    url: 'https://navigateaviationacademy.com/',
+    image: '/projects/navigate-aviation-academy.jpg',
+    preview: 'artwork',
+    surface: 'bg-white',
+  },
+  {
+    name: 'Voyage Enterprises',
+    category: 'Landing Page',
+    description:
+      'A conversion-focused landing page for a business finance company, built around a clear funding pitch, trust indicators and one-tap WhatsApp or call-to-apply for fast loan enquiries.',
+    highlights: ['Clear funding pitch', 'Trust stats section', 'One-tap WhatsApp / call to apply'],
+    tags: ['Finance', 'Conversion-focused', 'Mobile-first'],
+    url: 'https://voyagenterprises.com/',
+    image: '/projects/voyage-enterprises.png',
+    preview: 'artwork',
+    surface: 'bg-brand-50',
   },
 ]

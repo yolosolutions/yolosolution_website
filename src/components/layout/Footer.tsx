@@ -125,6 +125,14 @@ export function Footer() {
           <p className="text-xs text-brand-100/50">
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
+          <a
+            href={site.parent.url}
+            target="_blank"
+            rel="noopener"
+            className="py-1 text-xs text-brand-100/70 transition-colors hover:text-gold-400"
+          >
+            The digital division of <span className="font-semibold text-white">{site.parent.name}</span>
+          </a>
           <p className="text-xs text-brand-100/50">Est. {site.founded} · {site.location}</p>
         </Container>
       </div>
